@@ -22,13 +22,13 @@ cd postgres-setup
 ```
 
 ### 2. Create a Python Virtual Environment
-If you have not already cloned the project repository:
+From inside your project directory, run:
 ```powershell
-python -m venv venv
+python -m venv env
 ```
 
 ### 3. Create a Python Virtual Environment
-If you have not already cloned the project repository:
+On Windows Git Bash:
 ```powershell
 env\Scripts\Activate
 ```
