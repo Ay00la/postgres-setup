@@ -17,7 +17,7 @@ Before you begin, ensure you have the following installed:
 ### 1. Clone the Repository
 If you have not already cloned the project repository:
 ```powershell
-git clone hhttps://github.com/Ay00la/postgres-setup.git
+git clone https://github.com/Ay00la/postgres-setup.git
 cd postgres-setup
 ```
 
